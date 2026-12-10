@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/sibm-pune-resume-template?ref=github)
 
-![SIBM Pune Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c4-2208-7699-bb7a-0657c34e98f4/1796793926538.webp)
+![SIBM Pune Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c4-2208-7699-bb7a-0657c34e98f4/1796793926538.webp)
 
 [Download the sample PDF](sibm-pune-resume-template.pdf)
 
